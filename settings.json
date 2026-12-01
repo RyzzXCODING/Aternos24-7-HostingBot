@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "AlpoyyCIHUY",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
-    "version": "",
+    "ip": "havefun-iSj4.aternos.me",
+    "port": 59527,
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
@@ -20,7 +20,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "YourAuthPassword"
+      "password": "Alpoyy0101"
     },
     "anti-afk": {
       "enabled": true,
@@ -73,7 +73,7 @@
   },
   "discord": {
     "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "webhookUrl": "https://discord.com/api/webhooks/1577349853351256135/FLwg3SmPEoyrvdeWo2vekUNigl0O1mOZwXGKKTlrbiyjby6L6Uut24TZ7sqLAEf6HfBF",
     "events": {
       "connect": true,
       "disconnect": true,
@@ -82,6 +82,6 @@
   },
   "chat": {
     "respond": true,
-    "tpWhitelist": ["YourMinecraftUsername"]
+    "tpWhitelist": ["AlpoyyCihuy"]
   }
 }
